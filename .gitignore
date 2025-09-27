@@ -1,0 +1,22 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node
+frontend/node_modules/
+
+# Data & logs
+data/
+logs/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Docker
+*.local
+.env
